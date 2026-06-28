@@ -1,0 +1,41 @@
+{
+  "name": "hexbrew",
+  "version": "0.1.0",
+  "description": "Hexbrew - a match-3 roguelike. Balatro structure, Candy Crush mechanics, alchemy flavour.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit",
+    "sim": "npx tsx test/sim.ts",
+    "build:mobile": "npm run build && npx cap sync",
+    "cap:sync": "cap sync",
+    "cap:android": "cap open android",
+    "cap:ios": "cap open ios",
+    "android:bundle": "npm run build:mobile && cd android && ./gradlew bundleRelease"
+  },
+  "keywords": [
+    "game",
+    "roguelike",
+    "match-3",
+    "phaser",
+    "mobile"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/haptics": "^6.0.1",
+    "@capacitor/preferences": "^6.0.2",
+    "@capacitor/splash-screen": "^6.0.2",
+    "@capacitor/status-bar": "^6.0.1",
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2"
+  }
+}
